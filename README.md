@@ -120,6 +120,7 @@
 - [OnlyTerp/opengrok](https://github.com/OnlyTerp/opengrok) - 给现有 Grok Bot 换模型：证据化 wire map、LiquidGlass 观测台、云主机补丁
 - [GriffMurder/taskbullet-cursor-plugin](https://github.com/GriffMurder/taskbullet-cursor-plugin) - TaskBullet Agent MCP：把未完成工作委派给人肉 VA
 - [Firecrawl: Best Grok plugins](https://www.firecrawl.dev/blog/best-grok-plugins) - 插件 vs MCP 对比速览
+- [lucioamor/grokbot-dock](https://github.com/lucioamor/grokbot-dock) - 命令行、插件与 MCP 服务器：从 Codex、Claude Code、Grok Build 等本地代理经 webhook routine 向 Grok Bot 提问，回复汇入共享的 Drive 收件箱
 
 ## 评测对比
 
